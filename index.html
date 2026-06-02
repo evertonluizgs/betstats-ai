@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athletico-PR x Mirassol - Estatísticas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        .card {
+            background-color: #1a1a1a;
+            border-radius: 12px;
+        }
+        
+        .prob-bar {
+            height: 6px;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="bg-black text-white min-h-screen pb-12">
+    <div class="max-w-4xl mx-auto bg-[#0f0f0f] min-h-screen">
+        <!-- Header -->
+        <div class="px-6 pt-8 pb-6">
+            <h1 class="text-3xl font-bold text-center mb-6">Qual jogo quer uma estatísticas?</h1>
+            
+            <!-- Search -->
+            <div class="relative mb-6">
+                <div class="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400">
+                    <i class="fas fa-search"></i>
+                </div>
+                <input type="text" 
+                       value="Athletico-PR x Mirassol"
+                       class="w-full bg-[#1f1f1f] border border-orange-500 rounded-xl py-4 pl-12 pr-6 text-white placeholder-gray-500 focus:outline-none">
+            </div>
+
+            <!-- Button -->
+            <button onclick="alert('Estatísticas carregadas!')" 
+                    class="w-full bg-orange-500 hover:bg-orange-600 transition-colors text-white font-semibold py-4 rounded-xl text-lg">
+                Ver estatísticas
+            </button>
+        </div>
+
+        <!-- Match Header -->
+        <div class="mx-4 card p-5 mb-6">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-calendar text-gray-400"></i>
+                    <span class="font-medium">SÁBADO 30/05</span>
+                </div>
+                <div class="text-sm text-gray-400">30/05 • 16:00</div>
+                <div class="flex items-center gap-1 text-xs bg-gray-800 px-3 py-1 rounded-full">
+                    <div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+                    AO VIVO
+                </div>
+            </div>
+
+            <!-- Teams -->
+            <div class="flex items-center justify-between">
+                <!-- Athletico-PR -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center text-white font-bold text-xl">A</div>
+                    <div>
+                        <div class="font-semibold">Athletico-PR</div>
+                        <div class="text-xs text-gray-400">CASA</div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="flex gap-4 justify-center mb-2">
+                        <!-- Odds -->
+                        <div class="text-center">
+                            <div class="text-xs text-gray-400 mb-1">1</div>
+                            <div class="bg-[#1f1f1f] px-4 py-2 rounded-lg font-bold text-green-400">1.82</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-xs text-gray-400 mb-1">X</div>
+                            <div class="bg-[#1f1f1f] px-4 py-2 rounded-lg font-bold text-yellow-400">3.45</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-xs text-gray-400 mb-1">2</div>
+                            <div class="bg-[#1f1f1f] px-4 py-2 rounded-lg font-bold text-red-400">4.85</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mirassol -->
+                <div class="flex items-center gap-3">
+                    <div class="text-right">
+                        <div class="font-semibold">Mirassol</div>
+                        <div class="text-xs text-gray-400">FORA</div>
+                    </div>
+                    <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white font-bold text-xl">M</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Probabilidades -->
+        <div class="mx-4 card p-6 mb-6">
+            <div class="flex justify-between items-center mb-5">
+                <h2 class="font-semibold text-lg">PROBABILIDADE DE CADA RESULTADO</h2>
+                <i class="fas fa-info-circle text-gray-400"></i>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-6">
+                <!-- Athletico -->
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-red-500 mb-1">52%</div>
+                    <div class="text-sm text-gray-400">Athletico-PR</div>
+                    <div class="text-xs text-gray-500">Probabilidade de vitória</div>
+                    <div class="prob-bar bg-red-500 w-[52%] mt-3"></div>
+                </div>
+                
+                <!-- Empate -->
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-yellow-400 mb-1">27%</div>
+                    <div class="text-sm text-gray-400">Empate</div>
+                    <div class="text-xs text-gray-500">Probabilidade de empate</div>
+                    <div class="prob-bar bg-yellow-400 w-[27%] mt-3"></div>
+                </div>
+                
+                <!-- Mirassol -->
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-green-400 mb-1">21%</div>
+                    <div class="text-sm text-gray-400">Mirassol</div>
+                    <div class="text-xs text-gray-500">Probabilidade de vitória</div>
+                    <div class="prob-bar bg-green-400 w-[21%] mt-3"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Saldo Provável de Gols -->
+        <div class="mx-4 card p-6 mb-6">
+            <div class="flex justify-between items-center mb-5">
+                <h2 class="font-semibold text-lg">SALDO PROVÁVEL DE GOLS</h2>
+                <i class="fas fa-info-circle text-gray-400"></i>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-6 text-sm">
+                <div>
+                    <div class="flex justify-between mb-2">
+                        <span class="text-green-400">Athletico - vitória por 2+ gols</span>
+                        <span class="font-bold text-green-400">24%</span>
+                    </div>
+                    <div class="h-2 bg-green-400 rounded-full w-3/4"></div>
+                    
+                    <div class="flex justify-between mt-6 mb-2">
+                        <span class="text-green-400">Athletico - vitória por 1 gol</span>
+                        <span class="font-bold text-green-400">38%</span>
+                    </div>
+                    <div class="h-2 bg-green-400 rounded-full w-[95%]"></div>
+                </div>
+                
+                <div class="text-center pt-8">
+                    <div class="text-4xl font-bold text-yellow-400 mb-1">27%</div>
+                    <div class="text-sm text-gray-400">Empate</div>
+                    <div class="h-2 bg-yellow-400 rounded-full w-1/2 mx-auto mt-6"></div>
+                </div>
+                
+                <div class="text-right">
+                    <div class="flex justify-between mb-2">
+                        <span class="font-bold text-red-400">8%</span>
+                        <span class="text-red-400">Mirassol - vitória por 1 gol</span>
+                    </div>
+                    <div class="h-2 bg-red-400 rounded-full w-1/4 ml-auto"></div>
+                    
+                    <div class="flex justify-between mt-6 mb-2">
+                        <span class="font-bold text-red-400">3%</span>
+                        <span class="text-red-400">Mirassol - vitória por 2+ gols</span>
+                    </div>
+                    <div class="h-2 bg-red-400 rounded-full w-1/6 ml-auto"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Stats -->
+        <div class="mx-4 card p-6 mb-6">
+            <!-- Tabs -->
+            <div class="flex border-b border-gray-700 mb-6 overflow-x-auto">
+                <div class="px-6 py-3 border-b-2 border-orange-500 font-medium whitespace-nowrap">GERAL</div>
+                <div class="px-6 py-3 text-gray-400 whitespace-nowrap">ATAQUE</div>
+                <div class="px-6 py-3 text-gray-400 whitespace-nowrap">DEFESA</div>
+                <div class="px-6 py-3 text-gray-400 whitespace-nowrap">CASA/FORA</div>
+                <div class="px-6 py-3 text-gray-400 whitespace-nowrap">CONFRONTOS</div>
+                <div class="px-6 py-3 text-gray-400 whitespace-nowrap">FORMA RECENTE</div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8">
+                <!-- Left: Athletico -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-8 h-8 bg-red-600 rounded-full flex items-center justify-center text-white font-bold">A</div>
+                        <span class="font-semibold text-lg">Athletico-PR</span>
+                    </div>
+                    
+                    <div class="space-y-5">
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">Gols marcados (média)</span>
+                            <span class="font-bold">1.67</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">Gols sofridos (média)</span>
+                            <span class="font-bold">0.89</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">Over 1.5</span>
+                            <span class="font-bold text-green-400">60%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">Over 2.5</span>
+                            <span class="font-bold text-green-400">45%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">Ambas marcam</span>
+                            <span class="font-bold">56%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">Escanteios (média)</span>
+                            <span class="font-bold">5.4</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Last 5 -->
+                    <div class="mt-8">
+                        <div class="text-xs text-gray-400 mb-2">Últimos 5 jogos</div>
+                        <div class="flex gap-2">
+                            <div class="w-7 h-7 bg-green-500 rounded flex items-center justify-center text-xs font-bold">V</div>
+                            <div class="w-7 h-7 bg-green-500 rounded flex items-center justify-center text-xs font-bold">V</div>
+                            <div class="w-7 h-7 bg-green-500 rounded flex items-center justify-center text-xs font-bold">V</div>
+                            <div class="w-7 h-7 bg-red-500 rounded flex items-center justify-center text-xs font-bold">D</div>
+                            <div class="w-7 h-7 bg-yellow-500 rounded flex items-center justify-center text-xs font-bold">E</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Mirassol -->
+                <div class="text-right">
+                    <div class="flex items-center justify-end gap-3 mb-6">
+                        <span class="font-semibold text-lg">Mirassol</span>
+                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">M</div>
+                    </div>
+                    
+                    <div class="space-y-5">
+                        <div class="flex justify-between">
+                            <span class="font-bold">1.22</span>
+                            <span class="text-gray-400">Gols marcados (média)</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="font-bold">1.33</span>
+                            <span class="text-gray-400">Gols sofridos (média)</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="font-bold text-green-400">56%</span>
+                            <span class="text-gray-400">Over 1.5</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="font-bold text-green-400">33%</span>
+                            <span class="text-gray-400">Over 2.5</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="font-bold">44%</span>
+                            <span class="text-gray-400">Ambas marcam</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="font-bold">4.1</span>
+                            <span class="text-gray-400">Escanteios (média)</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Last 5 -->
+                    <div class="mt-8">
+                        <div class="text-xs text-gray-400 mb-2">Últimos 5 jogos</div>
+                        <div class="flex gap-2 justify-end">
+                            <div class="w-7 h-7 bg-yellow-500 rounded flex items-center justify-center text-xs font-bold">E</div>
+                            <div class="w-7 h-7 bg-green-500 rounded flex items-center justify-center text-xs font-bold">V</div>
+                            <div class="w-7 h-7 bg-red-500 rounded flex items-center justify-center text-xs font-bold">D</div>
+                            <div class="w-7 h-7 bg-green-500 rounded flex items-center justify-center text-xs font-bold">V</div>
+                            <div class="w-7 h-7 bg-red-500 rounded flex items-center justify-center text-xs font-bold">D</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Section -->
+        <div class="grid grid-cols-2 gap-4 mx-4">
+            <!-- Placar Prováveis -->
+            <div class="card p-5">
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="font-medium">PLACAR PROVÁVEIS</span>
+                    <i class="fas fa-info-circle text-gray-400"></i>
+                </div>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between items-center">
+                        <span>1 x 0</span>
+                        <div class="h-2 bg-green-400 w-40 rounded-full"></div>
+                        <span class="font-medium">22%</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span>2 x 0</span>
+                        <div class="h-2 bg-green-400 w-36 rounded-full"></div>
+                        <span class="font-medium">18%</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span>2 x 1</span>
+                        <div class="h-2 bg-green-400 w-32 rounded-full"></div>
+                        <span class="font-medium">16%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Média de Gols -->
+            <div class="card p-5">
+                <div class="text-center">
+                    <div class="text-xs text-gray-400">Total por partida</div>
+                    <div class="text-5xl font-bold text-green-400 mt-2">2.56</div>
+                    <div class="mt-4">
+                        <span class="bg-green-900 text-green-400 text-xs px-4 py-1 rounded-full">Over 2.5</span>
+                        <span class="ml-3 text-2xl font-bold">45%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Confronto Direto -->
+            <div class="card p-5 col-span-2">
+                <div class="flex justify-between mb-4">
+                    <div>
+                        <span class="font-medium">CONFRONTO DIRETO</span>
+                        <i class="fas fa-info-circle text-gray-400 ml-2"></i>
+                    </div>
+                    <span class="text-xs text-gray-400">Últimos 10 jogos</span>
+                </div>
+                
+                <div class="flex justify-center">
+                    <div class="relative w-48 h-48">
+                        <!-- Pie Chart (simulado com CSS) -->
+                        <div class="w-48 h-48 rounded-full border-[40px] border-green-400 border-r-yellow-400 border-b-red-400 border-l-transparent relative"></div>
+                        <div class="absolute inset-0 flex items-center justify-center text-center">
+                            <div>
+                                <div class="text-4xl font-bold">5</div>
+                                <div class="text-xs text-gray-400">Vitórias Athletico</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center gap-8 text-sm mt-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+                        <span>5 Vitórias Athletico</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 bg-yellow-400 rounded-full"></div>
+                        <span>2 Empates</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+                        <span>3 Vitórias Mirassol</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tendência -->
+        <div class="mx-4 mt-6 card p-5">
+            <div class="flex justify-between items-center">
+                <div>
+                    <span class="font-medium text-lg">Tendência</span>
+                    <div class="text-green-400 text-2xl font-bold">Over 2.5</div>
+                </div>
+                <div class="text-right">
+                    <div class="flex gap-1 justify-end">
+                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                        <div class="w-6 h-6 bg-green-500 rounded"></div>
+                        <div class="w-6 h-6 bg-gray-600 rounded"></div>
+                    </div>
+                    <div class="text-xs text-green-400 mt-2">Alta probabilidade</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Note -->
+        <div class="mx-4 mt-6 bg-[#1a1a1a] border-l-4 border-orange-500 p-4 text-sm">
+            ⚡ Athletico-PR tem 80% de jogos com 2+ gols nos últimos 10 jogos em casa.
+        </div>
+    </div>
+
+    <script>
+        // Tailwind script already loaded
+    </script>
+</body>
+</html>
